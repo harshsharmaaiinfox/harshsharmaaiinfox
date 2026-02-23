@@ -55,10 +55,6 @@ I love transforming complex ideas into clean, high-performance digital experienc
 
 ---
 
-## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
----
 
 ## 🔥 Contribution Streak
 ![Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight)
